@@ -33,7 +33,7 @@ imageproc = { version = "0.27", default-features = false }
 pdf-writer = "0.15"
 rusqlite = { version = "0.43", features = ["bundled"] }
 thiserror = "2"
-uniffi = "0.32"
+uniffi = "0.33"
 uuid = { version = "1", features = ["v4"] }
 # Pure-Rust deflate only: cross-compiles to Android and iOS without C code.
 zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
