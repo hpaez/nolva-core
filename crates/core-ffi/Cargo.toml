@@ -26,7 +26,7 @@ uniffi.workspace = true
 
 [dev-dependencies]
 image = { workspace = true, features = ["png"] }
-lopdf = "0.47"
+lopdf = "0.48"
 imageproc.workspace = true
 tempfile.workspace = true
 
